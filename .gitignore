@@ -1,0 +1,9 @@
+/build/
+/dist/
+*.dll
+*.zip
+*.rigs
+*.bar
+*.pak
+__pycache__/
+pwsh.log
